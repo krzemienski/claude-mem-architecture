@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-mem-architecture"
+version = "0.1.0"
+description = "SQLite observation store with cross-session memory search for cumulative organizational knowledge"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Nick Krzemienski"}]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+claude-mem = "claude_mem_architecture.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
