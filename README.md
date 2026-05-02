@@ -1,5 +1,13 @@
 # Claude Mem Architecture
 
+> Python + SQLite observation store — cross-session memory for Claude Code agents.
+
+Live site: [withagents.dev/posts/post-12-claude-mem](https://withagents.dev/posts/post-12-claude-mem)
+Field journal entry: [withagents.dev/posts/post-12-claude-mem](https://withagents.dev/posts/post-12-claude-mem)
+
+---
+
+
 > Building a cross-session memory architecture that turns individual Claude sessions into cumulative organizational knowledge.
 
 Claude Code sessions are stateless by design. Across 14,391 sessions, that statelessness becomes expensive -- the same bugs, patterns, and wrong approaches recur. claude-mem is an append-only observation store with semantic vector search that lets new sessions query what past sessions learned. Sessions with memory access resolve issues 3.2x faster, and a pattern analyzer has identified 23 recurring mistake categories.
